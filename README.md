@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ArpanHait/SHOW_DOWN/tree/master/0002-add-two-numbers) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ArpanHait/SHOW_DOWN/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Two Pointers
 |  |
@@ -96,4 +97,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ArpanHait/SHOW_DOWN/tree/master/1838-frequency-of-the-most-frequent-element) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/ArpanHait/SHOW_DOWN/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/ArpanHait/SHOW_DOWN/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
