@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/ArpanHait/SHOW_DOWN/tree/master/0056-merge-intervals) |
 | [0209-minimum-size-subarray-sum](https://github.com/ArpanHait/SHOW_DOWN/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/ArpanHait/SHOW_DOWN/tree/master/0219-contains-duplicate-ii) |
 | [0457-circular-array-loop](https://github.com/ArpanHait/SHOW_DOWN/tree/master/0457-circular-array-loop) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/ArpanHait/SHOW_DOWN/tree/master/0056-merge-intervals) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ArpanHait/SHOW_DOWN/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Math
 |  |
@@ -105,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ArpanHait/SHOW_DOWN/tree/master/0002-add-two-numbers) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/ArpanHait/SHOW_DOWN/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
