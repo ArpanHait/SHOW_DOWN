@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/ArpanHait/SHOW_DOWN/tree/master/0056-merge-intervals) |
+| [0057-insert-interval](https://github.com/ArpanHait/SHOW_DOWN/tree/master/0057-insert-interval) |
 | [0209-minimum-size-subarray-sum](https://github.com/ArpanHait/SHOW_DOWN/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/ArpanHait/SHOW_DOWN/tree/master/0219-contains-duplicate-ii) |
 | [0457-circular-array-loop](https://github.com/ArpanHait/SHOW_DOWN/tree/master/0457-circular-array-loop) |
