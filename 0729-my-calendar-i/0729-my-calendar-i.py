@@ -10,9 +10,3 @@ class MyCalendar:
 
         self.bookings.append((startTime, endTime))
         return True
-        
-
-
-# Your MyCalendar object will be instantiated and called as such:
-# obj = MyCalendar()
-# param_1 = obj.book(startTime,endTime)
